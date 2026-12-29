@@ -41,12 +41,12 @@ I'm a Python developer focused on building **agentic AI systems**, **multi-agent
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| ✈️ [**Python-A2A-Travel**](https://github.com/RohanAlmighty/Python-A2A-Travel) | Multi-agent travel assistant (Bookings, Support & Host agents) collaborating over A2A | `A2A Protocol` `LangGraph` `pgvector` `SQLAlchemy` `Gemini` |
-| 🎬 [**Python-FastMCP-WatchList**](https://github.com/RohanAlmighty/Python-FastMCP-WatchList) | Movie Watchlist MCP server with LLM sampling for AI-powered summaries ([Demo](https://www.youtube.com/watch?v=bC9ybRbxmMA)) | `FastMCP` `MCP` `Python` |
+| ✈️ [**Python-A2A-Travel**](https://github.com/RohanAlmighty/Python-A2A-Travel) | Multi-agent travel assistant (Bookings, Support & Host agents) collaborating over A2A ([Live Demo](https://python-a2a-travel.onrender.com)) | `A2A Protocol` `LangGraph` `pgvector` `SQLAlchemy` `Gemini` |
+| 🎬 [**Python-FastMCP-WatchList**](https://github.com/RohanAlmighty/Python-FastMCP-WatchList) | Movie Watchlist MCP server with LLM sampling for AI-powered summaries ([Video Demo](https://www.youtube.com/watch?v=bC9ybRbxmMA) · [MCP Server](https://python-fastmcp-watchlist.onrender.com)) | `FastMCP` `MCP` `Python` |
 | 🧪 [**Python-A2A-Lab**](https://github.com/RohanAlmighty/Python-A2A-Lab) | Hands-on lessons for learning the Agent-to-Agent protocol from scratch with `a2a-sdk` | `A2A SDK` `Ollama` `Groq` `Gemini` `uv` |
 | 🕸️ [**Python-LangGraph-Lab**](https://github.com/RohanAlmighty/Python-LangGraph-Lab) & [**Python-LangChain-Lab**](https://github.com/RohanAlmighty/Python-LangChain-Lab) | Progressive hands-on labs covering stateful graphs, chains, and multi-provider LLM setups | `LangGraph` `LangChain` `Ollama` `Groq` `Gemini` |
 | 🔌 [**Python-LLM-Connector**](https://github.com/RohanAlmighty/Python-LLM-Connector) | Lightweight CLI for prompting OpenAI-compatible cloud and local LLM providers | `OpenAI SDK` `Python` |
-| 🌐 [**Python-FastAPI-SocialApp**](https://github.com/RohanAlmighty/Python-FastAPI-SocialApp) & [**TasksApp**](https://github.com/RohanAlmighty/Python-FastAPI-TasksApp) | Full-stack FastAPI web applications with auth, Jinja2 templates, and relational storage | `FastAPI` `SQLAlchemy` `Jinja2` `PostgreSQL` |
+| 🌐 [**Python-FastAPI-SocialApp**](https://github.com/RohanAlmighty/Python-FastAPI-SocialApp) & [**TasksApp**](https://github.com/RohanAlmighty/Python-FastAPI-TasksApp) | Full-stack FastAPI web applications with auth, Jinja2 templates, and relational storage ([SocialApp Live](https://python-fastapi-socialapp.onrender.com) · [TasksApp Live](https://python-fastapi-tasksapp.onrender.com)) | `FastAPI` `SQLAlchemy` `Jinja2` `PostgreSQL` |
 
 <details>
 <summary><b>📂 More projects</b></summary>
