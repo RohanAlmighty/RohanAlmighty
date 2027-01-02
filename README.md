@@ -6,7 +6,7 @@
 
 **Python Engineer** · **Agentic AI & Multi-Agent Systems** · **Backend & APIs**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6272A4?style=for-the-badge&logo=githubpages&logoColor=white)](https://rohanalmighty.github.io/RohanAlmighty/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6272A4?style=for-the-badge&logo=githubpages&logoColor=white)](https://rohanalmighty.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohanalmighty/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Rohan_Almighty)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rohan.almighty)
